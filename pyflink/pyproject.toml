@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "Real-Time IoT Data Streaming Pipeline"
+version = "0.1.0"
+description = "Apache Flink Table API tutorial"
+authors = ["bikram dutta"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.11"
+apache-flink = "1.18"
+kafka-python = "^2.0.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
